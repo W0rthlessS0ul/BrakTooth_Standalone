@@ -1,0 +1,11 @@
+.pio
+.vscode
+build
+sdkconfig
+bin
+src/ui/html_assets.c
+src/ui/html_assets.h
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
